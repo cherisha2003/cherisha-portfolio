@@ -30,7 +30,7 @@ export default function About() {
           <div className="hobbies"><span><ChefHat /> Cooking</span><span><BookOpen /> Reading novels</span><span><MapPin /> Exploring new places</span></div>
           <div className="education-block">
             <div className="education-icon"><GraduationCap /></div>
-            <div><b>MS Computer Science</b><span>Georgia State University · GPA 3.70/4.00 · Expected May 2027</span></div>
+            <div><b>MS Computer Science</b><span>Georgia State University · GPA 3.74/4.00 · Expected May 2027</span></div>
             <div><b>B.Tech Computer Science (AI/ML)</b><span>Hindustan Institute of Technology & Science · 7.92/10 · June 2025</span></div>
           </div>
           <div className="about-social"><a href="https://github.com/cherisha2003" target="_blank"><Code2 /> GitHub</a><a href="https://www.linkedin.com/in/cherishakg/" target="_blank"><Link2 /> LinkedIn</a><a href="mailto:cherishakg2003@gmail.com"><Mail /> Email</a></div>
